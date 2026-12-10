@@ -1,0 +1,343 @@
+{
+  "schema": "q04-observations-v1",
+  "sessions": [
+    {
+      "id": "FRIDAY",
+      "as_of": "2025-08-01T15:00:00Z",
+      "rows": [
+        {
+          "symbol": "FICT-ALDER",
+          "bars": [
+            {
+              "at": "2025-08-01T14:51:00Z",
+              "close_cents": 1000,
+              "volume": 1
+            },
+            {
+              "at": "2025-08-01T14:52:00Z",
+              "close_cents": 1010,
+              "volume": 2
+            },
+            {
+              "at": "2025-08-01T14:53:00Z",
+              "close_cents": 1020,
+              "volume": 3
+            },
+            {
+              "at": "2025-08-01T14:54:00Z",
+              "close_cents": 1010,
+              "volume": 4
+            },
+            {
+              "at": "2025-08-01T14:55:00Z",
+              "close_cents": 1000,
+              "volume": 5
+            },
+            {
+              "at": "2025-08-01T14:56:00Z",
+              "close_cents": 1000,
+              "volume": 6
+            },
+            {
+              "at": "2025-08-01T14:57:00Z",
+              "close_cents": 1010,
+              "volume": 7
+            },
+            {
+              "at": "2025-08-01T14:58:00Z",
+              "close_cents": 1030,
+              "volume": 8
+            },
+            {
+              "at": "2025-08-01T14:59:00Z",
+              "close_cents": 1040,
+              "volume": 9
+            }
+          ],
+          "quote": {
+            "at": "2025-08-01T14:59:30Z",
+            "bid_cents": 1039,
+            "ask_cents": 1041
+          }
+        },
+        {
+          "symbol": "FICT-BIRCH",
+          "bars": [
+            {
+              "at": "2025-08-01T14:51:00Z",
+              "close_cents": 950,
+              "volume": 1
+            },
+            {
+              "at": "2025-08-01T14:52:00Z",
+              "close_cents": 950,
+              "volume": 2
+            },
+            {
+              "at": "2025-08-01T14:53:00Z",
+              "close_cents": 950,
+              "volume": 3
+            },
+            {
+              "at": "2025-08-01T14:54:00Z",
+              "close_cents": 950,
+              "volume": 4
+            },
+            {
+              "at": "2025-08-01T14:55:00Z",
+              "close_cents": 950,
+              "volume": 5
+            },
+            {
+              "at": "2025-08-01T14:56:00Z",
+              "close_cents": 950,
+              "volume": 6
+            },
+            {
+              "at": "2025-08-01T14:57:00Z",
+              "close_cents": 950,
+              "volume": 7
+            },
+            {
+              "at": "2025-08-01T14:58:00Z",
+              "close_cents": 950,
+              "volume": 8
+            },
+            {
+              "at": "2025-08-01T14:59:00Z",
+              "close_cents": 950,
+              "volume": 9
+            }
+          ],
+          "quote": {
+            "at": "2025-08-01T14:59:29Z",
+            "bid_cents": 948,
+            "ask_cents": 950
+          }
+        },
+        {
+          "symbol": "FICT-CEDAR",
+          "bars": [
+            {
+              "at": "2025-08-01T14:51:00Z",
+              "close_cents": 700,
+              "volume": 1
+            },
+            {
+              "at": "2025-08-01T14:52:00Z",
+              "close_cents": 700,
+              "volume": 2
+            },
+            {
+              "at": "2025-08-01T14:53:00Z",
+              "close_cents": 700,
+              "volume": 3
+            },
+            {
+              "at": "2025-08-01T14:54:00Z",
+              "close_cents": 700,
+              "volume": 4
+            },
+            {
+              "at": "2025-08-01T14:55:00Z",
+              "close_cents": 700,
+              "volume": 5
+            },
+            {
+              "at": "2025-08-01T14:56:00Z",
+              "close_cents": 700,
+              "volume": 6
+            },
+            {
+              "at": "2025-08-01T14:57:00Z",
+              "close_cents": 700,
+              "volume": 7
+            },
+            {
+              "at": "2025-08-01T14:58:00Z",
+              "close_cents": 700,
+              "volume": 8
+            },
+            {
+              "at": "2025-08-01T14:59:00Z",
+              "close_cents": 700,
+              "volume": 9
+            }
+          ],
+          "quote": null
+        },
+        {
+          "symbol": "FICT-ELM",
+          "bars": [
+            {
+              "at": "2025-08-01T14:51:00Z",
+              "close_cents": 600,
+              "volume": 1
+            },
+            {
+              "at": "2025-08-01T14:52:00Z",
+              "close_cents": 600,
+              "volume": 2
+            },
+            {
+              "at": "2025-08-01T14:53:00Z",
+              "close_cents": 600,
+              "volume": 3
+            },
+            {
+              "at": "2025-08-01T14:53:30Z",
+              "close_cents": 600,
+              "volume": 4
+            },
+            {
+              "at": "2025-08-01T14:55:00Z",
+              "close_cents": 600,
+              "volume": 5
+            },
+            {
+              "at": "2025-08-01T14:56:00Z",
+              "close_cents": 600,
+              "volume": 6
+            },
+            {
+              "at": "2025-08-01T14:57:00Z",
+              "close_cents": 600,
+              "volume": 7
+            },
+            {
+              "at": "2025-08-01T14:58:00Z",
+              "close_cents": 600,
+              "volume": 8
+            },
+            {
+              "at": "2025-08-01T14:59:00Z",
+              "close_cents": 600,
+              "volume": 9
+            }
+          ],
+          "quote": {
+            "at": "2025-08-01T14:59:55Z",
+            "bid_cents": 598,
+            "ask_cents": 602
+          }
+        }
+      ]
+    },
+    {
+      "id": "MONDAY",
+      "as_of": "2025-08-04T15:00:00Z",
+      "rows": [
+        {
+          "symbol": "FICT-ALDER",
+          "bars": [
+            {
+              "at": "2025-08-04T14:51:00Z",
+              "close_cents": 1000,
+              "volume": 1
+            },
+            {
+              "at": "2025-08-04T14:52:00Z",
+              "close_cents": 1000,
+              "volume": 2
+            },
+            {
+              "at": "2025-08-04T14:53:00Z",
+              "close_cents": 1000,
+              "volume": 3
+            },
+            {
+              "at": "2025-08-04T14:54:00Z",
+              "close_cents": 1000,
+              "volume": 4
+            },
+            {
+              "at": "2025-08-04T14:55:00Z",
+              "close_cents": 1000,
+              "volume": 5
+            },
+            {
+              "at": "2025-08-04T14:56:00Z",
+              "close_cents": 1000,
+              "volume": 6
+            },
+            {
+              "at": "2025-08-04T14:57:00Z",
+              "close_cents": 1000,
+              "volume": 7
+            },
+            {
+              "at": "2025-08-04T14:58:00Z",
+              "close_cents": 1000,
+              "volume": 8
+            },
+            {
+              "at": "2025-08-04T14:59:00Z",
+              "close_cents": 1000,
+              "volume": 9
+            }
+          ],
+          "quote": {
+            "at": "2025-08-04T14:59:59Z",
+            "bid_cents": 998,
+            "ask_cents": 1002
+          }
+        },
+        {
+          "symbol": "FICT-BIRCH",
+          "bars": [
+            {
+              "at": "2025-08-04T14:51:00Z",
+              "close_cents": 949,
+              "volume": 1
+            },
+            {
+              "at": "2025-08-04T14:52:00Z",
+              "close_cents": 949,
+              "volume": 2
+            },
+            {
+              "at": "2025-08-04T14:53:00Z",
+              "close_cents": 949,
+              "volume": 3
+            },
+            {
+              "at": "2025-08-04T14:54:00Z",
+              "close_cents": 949,
+              "volume": 4
+            },
+            {
+              "at": "2025-08-04T14:55:00Z",
+              "close_cents": 949,
+              "volume": 5
+            },
+            {
+              "at": "2025-08-04T14:56:00Z",
+              "close_cents": 949,
+              "volume": 6
+            },
+            {
+              "at": "2025-08-04T14:57:00Z",
+              "close_cents": 949,
+              "volume": 7
+            },
+            {
+              "at": "2025-08-04T14:58:00Z",
+              "close_cents": 949,
+              "volume": 8
+            },
+            {
+              "at": "2025-08-04T14:59:00Z",
+              "close_cents": 949,
+              "volume": 9
+            }
+          ],
+          "quote": {
+            "at": "2025-08-04T15:00:01Z",
+            "bid_cents": 948,
+            "ask_cents": 950
+          }
+        }
+      ]
+    }
+  ]
+}

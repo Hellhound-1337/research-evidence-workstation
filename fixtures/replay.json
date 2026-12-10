@@ -1,0 +1,427 @@
+{
+  "kind": "synthetic",
+  "session_at": "2026-12-08T15:00:00Z",
+  "rows": [
+    {
+      "symbol": "FICT-CLEAR",
+      "bars": [
+        {
+          "at": "2026-12-08T14:50:00Z",
+          "close_cents": 1000,
+          "volume": 10
+        },
+        {
+          "at": "2026-12-08T14:51:00Z",
+          "close_cents": 1010,
+          "volume": 11
+        },
+        {
+          "at": "2026-12-08T14:52:00Z",
+          "close_cents": 1020,
+          "volume": 12
+        },
+        {
+          "at": "2026-12-08T14:53:00Z",
+          "close_cents": 1030,
+          "volume": 13
+        },
+        {
+          "at": "2026-12-08T14:54:00Z",
+          "close_cents": 1040,
+          "volume": 14
+        },
+        {
+          "at": "2026-12-08T14:55:00Z",
+          "close_cents": 1050,
+          "volume": 15
+        },
+        {
+          "at": "2026-12-08T14:56:00Z",
+          "close_cents": 1060,
+          "volume": 16
+        },
+        {
+          "at": "2026-12-08T14:57:00Z",
+          "close_cents": 1070,
+          "volume": 17
+        },
+        {
+          "at": "2026-12-08T14:58:00Z",
+          "close_cents": 1080,
+          "volume": 18
+        },
+        {
+          "at": "2026-12-08T14:59:00Z",
+          "close_cents": 1090,
+          "volume": 19
+        }
+      ],
+      "quote": {
+        "at": "2026-12-08T14:59:30Z",
+        "bid_cents": 1088,
+        "ask_cents": 1092
+      },
+      "witness": null
+    },
+    {
+      "symbol": "FICT-STALE",
+      "bars": [
+        {
+          "at": "2026-12-08T14:50:00Z",
+          "close_cents": 1006,
+          "volume": 13
+        },
+        {
+          "at": "2026-12-08T14:51:00Z",
+          "close_cents": 1017,
+          "volume": 15
+        },
+        {
+          "at": "2026-12-08T14:52:00Z",
+          "close_cents": 1030,
+          "volume": 17
+        },
+        {
+          "at": "2026-12-08T14:53:00Z",
+          "close_cents": 1033,
+          "volume": 19
+        },
+        {
+          "at": "2026-12-08T14:54:00Z",
+          "close_cents": 1050,
+          "volume": 21
+        },
+        {
+          "at": "2026-12-08T14:55:00Z",
+          "close_cents": 1057,
+          "volume": 23
+        },
+        {
+          "at": "2026-12-08T14:56:00Z",
+          "close_cents": 1066,
+          "volume": 25
+        },
+        {
+          "at": "2026-12-08T14:57:00Z",
+          "close_cents": 1077,
+          "volume": 27
+        },
+        {
+          "at": "2026-12-08T14:58:00Z",
+          "close_cents": 1090,
+          "volume": 29
+        },
+        {
+          "at": "2026-12-08T14:59:00Z",
+          "close_cents": 1093,
+          "volume": 31
+        }
+      ],
+      "quote": {
+        "at": "2026-12-08T14:59:29Z",
+        "bid_cents": 1088,
+        "ask_cents": 1092
+      },
+      "witness": null
+    },
+    {
+      "symbol": "FICT-MISSING",
+      "bars": [
+        {
+          "at": "2026-12-08T14:50:00Z",
+          "close_cents": 999,
+          "volume": 13
+        },
+        {
+          "at": "2026-12-08T14:51:00Z",
+          "close_cents": 1010,
+          "volume": 16
+        },
+        {
+          "at": "2026-12-08T14:52:00Z",
+          "close_cents": 1023,
+          "volume": 19
+        },
+        {
+          "at": "2026-12-08T14:53:00Z",
+          "close_cents": 1038,
+          "volume": 22
+        },
+        {
+          "at": "2026-12-08T14:54:00Z",
+          "close_cents": 1042,
+          "volume": 25
+        },
+        {
+          "at": "2026-12-08T14:55:00Z",
+          "close_cents": 1048,
+          "volume": 28
+        },
+        {
+          "at": "2026-12-08T14:56:00Z",
+          "close_cents": 1069,
+          "volume": 16
+        },
+        {
+          "at": "2026-12-08T14:57:00Z",
+          "close_cents": 1079,
+          "volume": 19
+        },
+        {
+          "at": "2026-12-08T14:58:00Z",
+          "close_cents": 1078,
+          "volume": 22
+        },
+        {
+          "at": "2026-12-08T14:59:00Z",
+          "close_cents": 1092,
+          "volume": 25
+        }
+      ],
+      "quote": null,
+      "witness": null
+    },
+    {
+      "symbol": "FICT-MISMATCH",
+      "bars": [
+        {
+          "at": "2026-12-08T14:50:00Z",
+          "close_cents": 1004,
+          "volume": 13
+        },
+        {
+          "at": "2026-12-08T14:51:00Z",
+          "close_cents": 1015,
+          "volume": 17
+        },
+        {
+          "at": "2026-12-08T14:52:00Z",
+          "close_cents": 1028,
+          "volume": 21
+        },
+        {
+          "at": "2026-12-08T14:53:00Z",
+          "close_cents": 1029,
+          "volume": 25
+        },
+        {
+          "at": "2026-12-08T14:54:00Z",
+          "close_cents": 1046,
+          "volume": 29
+        },
+        {
+          "at": "2026-12-08T14:55:00Z",
+          "close_cents": 1051,
+          "volume": 17
+        },
+        {
+          "at": "2026-12-08T14:56:00Z",
+          "close_cents": 1058,
+          "volume": 21
+        },
+        {
+          "at": "2026-12-08T14:57:00Z",
+          "close_cents": 1067,
+          "volume": 25
+        },
+        {
+          "at": "2026-12-08T14:58:00Z",
+          "close_cents": 1078,
+          "volume": 29
+        },
+        {
+          "at": "2026-12-08T14:59:00Z",
+          "close_cents": 1091,
+          "volume": 33
+        }
+      ],
+      "quote": {
+        "at": "2026-12-08T14:59:50Z",
+        "bid_cents": 1088,
+        "ask_cents": 1092
+      },
+      "witness": {
+        "ema9_cents": "999.000000",
+        "close_weighted_vwap_cents": "999.000000"
+      }
+    },
+    {
+      "symbol": "FICT-GAP",
+      "bars": [
+        {
+          "at": "2026-12-08T14:50:00Z",
+          "close_cents": 1009,
+          "volume": 13
+        },
+        {
+          "at": "2026-12-08T14:51:00Z",
+          "close_cents": 1020,
+          "volume": 18
+        },
+        {
+          "at": "2026-12-08T14:52:00Z",
+          "close_cents": 1018,
+          "volume": 23
+        },
+        {
+          "at": "2026-12-08T14:53:00Z",
+          "close_cents": 1033,
+          "volume": 28
+        },
+        {
+          "at": "2026-12-08T14:55:00Z",
+          "close_cents": 1060,
+          "volume": 17
+        },
+        {
+          "at": "2026-12-08T14:56:00Z",
+          "close_cents": 1064,
+          "volume": 22
+        },
+        {
+          "at": "2026-12-08T14:57:00Z",
+          "close_cents": 1070,
+          "volume": 27
+        },
+        {
+          "at": "2026-12-08T14:58:00Z",
+          "close_cents": 1078,
+          "volume": 32
+        },
+        {
+          "at": "2026-12-08T14:59:00Z",
+          "close_cents": 1088,
+          "volume": 20
+        }
+      ],
+      "quote": {
+        "at": "2026-12-08T14:59:47Z",
+        "bid_cents": 1088,
+        "ask_cents": 1092
+      },
+      "witness": null
+    },
+    {
+      "symbol": "FICT-FUTURE",
+      "bars": [
+        {
+          "at": "2026-12-08T14:50:00Z",
+          "close_cents": 998,
+          "volume": 13
+        },
+        {
+          "at": "2026-12-08T14:51:00Z",
+          "close_cents": 1009,
+          "volume": 19
+        },
+        {
+          "at": "2026-12-08T14:52:00Z",
+          "close_cents": 1022,
+          "volume": 25
+        },
+        {
+          "at": "2026-12-08T14:53:00Z",
+          "close_cents": 1037,
+          "volume": 13
+        },
+        {
+          "at": "2026-12-08T14:54:00Z",
+          "close_cents": 1038,
+          "volume": 19
+        },
+        {
+          "at": "2026-12-08T14:55:00Z",
+          "close_cents": 1057,
+          "volume": 25
+        },
+        {
+          "at": "2026-12-08T14:56:00Z",
+          "close_cents": 1062,
+          "volume": 31
+        },
+        {
+          "at": "2026-12-08T14:57:00Z",
+          "close_cents": 1069,
+          "volume": 19
+        },
+        {
+          "at": "2026-12-08T14:58:00Z",
+          "close_cents": 1078,
+          "volume": 25
+        },
+        {
+          "at": "2026-12-08T14:59:00Z",
+          "close_cents": 1089,
+          "volume": 31
+        }
+      ],
+      "quote": {
+        "at": "2026-12-08T15:00:01Z",
+        "bid_cents": 1088,
+        "ask_cents": 1092
+      },
+      "witness": null
+    },
+    {
+      "symbol": "FICT-OLD",
+      "bars": [
+        {
+          "at": "2026-12-08T14:47:00Z",
+          "close_cents": 1002,
+          "volume": 13
+        },
+        {
+          "at": "2026-12-08T14:48:00Z",
+          "close_cents": 1013,
+          "volume": 20
+        },
+        {
+          "at": "2026-12-08T14:49:00Z",
+          "close_cents": 1026,
+          "volume": 27
+        },
+        {
+          "at": "2026-12-08T14:50:00Z",
+          "close_cents": 1024,
+          "volume": 15
+        },
+        {
+          "at": "2026-12-08T14:51:00Z",
+          "close_cents": 1041,
+          "volume": 22
+        },
+        {
+          "at": "2026-12-08T14:52:00Z",
+          "close_cents": 1060,
+          "volume": 29
+        },
+        {
+          "at": "2026-12-08T14:53:00Z",
+          "close_cents": 1064,
+          "volume": 17
+        },
+        {
+          "at": "2026-12-08T14:54:00Z",
+          "close_cents": 1070,
+          "volume": 24
+        },
+        {
+          "at": "2026-12-08T14:55:00Z",
+          "close_cents": 1078,
+          "volume": 31
+        },
+        {
+          "at": "2026-12-08T14:56:00Z",
+          "close_cents": 1088,
+          "volume": 19
+        }
+      ],
+      "quote": {
+        "at": "2026-12-08T14:59:55Z",
+        "bid_cents": 1088,
+        "ask_cents": 1092
+      },
+      "witness": null
+    }
+  ]
+}
