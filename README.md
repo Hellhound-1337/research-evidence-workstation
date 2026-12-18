@@ -27,9 +27,7 @@ Stop the local server with Ctrl+C.
 
 - [forge_app.py](forge_app.py)
 
-## Visual evidence
-
-No screenshot is bundled with this review snapshot. The professional case study retains the existing labeled visual evidence.
+## Case study
 
 [Professional case study](https://app.notion.com/p/43298b9d18098139ad0ef173cb9ee09c)
 
