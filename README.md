@@ -29,8 +29,8 @@ Stop the local server with Ctrl+C.
 
 ## Case study
 
-[Professional case study](https://app.notion.com/p/43298b9d18098139ad0ef173cb9ee09c)
+[Project case study](https://opposite-pudding-f4d.notion.site/Will-Patel-Projects-Life-Selected-Cases-43d98b9d1809817ba545c5c5d28013b0)
 
-## Sources and redistribution
+## Sources and reuse
 
-Private review snapshot; no public distribution license is granted here.
+Published for portfolio review and reproducibility. No public reuse or redistribution license has been granted; source data retains its own terms.
